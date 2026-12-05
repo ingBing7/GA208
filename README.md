@@ -255,3 +255,27 @@ https://github.com/vividbot/GDIM32-Final/commit/826c32ba267024e8bd38016b1e82f08d
 Implemented the new level design! Wanted to work on the UI, but Sean ended up working on UI and I didn't want to create any merge issues. So intead I worked on fixing some NPC issues (like the DialogBox not triggering correctly when there are multiple NPCS in the scene) and FINALLY got around to fixing the rat movement, which I have been meaning to do. 
 
 The Level Design was definitely the biggest, so I liked the Commit that had that finished, but most of my other fixes were in the following commits!
+
+### W12
+
+#### Playtest notes
+Still unclear where the quest is
+Player controller sticky
+Damien wanted to give items to ghost
+Box sticking to air
+Audio or visual inication task is finished
+Damien suggested having multiple quest zones for one task
+
+Damien liked that quests are simultaneous 
+Box shouldn't be in one location
+Wants more ghost interaction
+
+#### Tasks for the day
+
+My tasks today are a lot of view related things, such as shader work and lighting! A little script light, so I'm also working on some more bug fixing regarding the NPCS, as Damien found a bug with them where their dialog will overlap if you interrupt a different NPC.
+
+#### Tasks for the day reflection
+
+https://github.com/travislindenreid/GDIM32-Final/commit/232c76cea12a6bca931eed0a629d68f4add2dc9c
+
+Finished the shaders and lighting, also fixed a couple bugs such as the dialog bug and some physics objects bugs. I then worked on some sprite work for the hands and  small variable tweaks. Linked my lighting push since I think it looks pretty in the scene...
